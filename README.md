@@ -38,9 +38,9 @@ The node finds kukkiri by itself (the Windows app's install folder, or `kukkiri`
 
 ## Kukkiri Mosaic Add
 
-The opposite direction: adds a block mosaic over the bare genitals in the video (square blocks on a grid fixed to the
-frame). Open the template *kukkiri_v2v_add_mosaic*: **Load Video** → **Kukkiri Mosaic Add** → **Save Video**.
-`sensitivity` `high` misses fewer (and may mosaic a few things that are not genitals); `block_size` is the block size
+The opposite direction: adds a block mosaic over the areas that are normally censored (square blocks on a grid
+fixed to the frame). Open the template *kukkiri_v2v_add_mosaic*: **Load Video** → **Kukkiri Mosaic Add** → **Save Video**.
+`sensitivity` `high` misses fewer (and may mosaic a few areas that need none); `block_size` is the block size
 in pixels (0: a 36th of the frame height). It is best effort, so check the result: a frame the detector misses for longer than a
 few frames stays uncensored.
 
